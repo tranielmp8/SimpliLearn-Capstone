@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv sync:*)",
+      "Bash(uv pip:*)",
+      "Bash(uv run:*)",
+      "Bash(findstr /i langchain)",
+      "Bash(uv python:*)",
+      "WebFetch(domain:console.groq.com)"
+    ]
+  }
+}

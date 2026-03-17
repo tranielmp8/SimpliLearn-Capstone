@@ -1,0 +1,23 @@
+[project]
+name = "insightforge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=1.4.0",
+    "streamlit>=1.25.0",
+    "langchain-ollama",
+    "langchain-community",
+    "langchain-groq",
+    "langchain>=0.3,<1.0",
+    "pdf2image",
+    "pypdf",
+    "openpyxl",
+    "faiss-cpu",
+    "sentence-transformers",
+    "xmltodict",
+    "langgraph",
+    "matplotlib",
+    "duckduckgo-search>=6.0",
+]
